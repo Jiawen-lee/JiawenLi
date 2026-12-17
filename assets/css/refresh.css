@@ -45,7 +45,7 @@ div.wrapper {
   max-width: 1240px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 208px minmax(0, 1fr);
+  grid-template-columns: 240px minmax(0, 1fr);
   gap: 72px;
   align-items: start;
   padding: 56px 0 72px;
@@ -89,7 +89,7 @@ footer:empty { display: none; }
 }
 .publications .pub-row {
   display: grid;
-  grid-template-columns: 240px minmax(0, 1fr);
+  grid-template-columns: 208px minmax(0, 1fr);
   align-items: start;
   gap: 28px;
   margin: 0;

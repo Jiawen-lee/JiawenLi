@@ -89,7 +89,7 @@ footer:empty { display: none; }
 }
 .publications .pub-row {
   display: grid;
-  grid-template-columns: minmax(0, 44%) minmax(0, 1fr);
+  grid-template-columns: 240px minmax(0, 1fr);
   align-items: start;
   gap: 28px;
   margin: 0;
@@ -97,6 +97,9 @@ footer:empty { display: none; }
 .publications .pub-row-text-only { grid-template-columns: 1fr; }
 .publication-figure {
   display: block;
+  width: 240px;
+  max-width: 100%;
+  height: 160px;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 12px;
@@ -107,7 +110,7 @@ footer:empty { display: none; }
   display: block;
   width: 100%;
   max-width: none;
-  height: auto;
+  height: 100%;
   object-fit: contain;
   margin: 0;
   padding: 12px;

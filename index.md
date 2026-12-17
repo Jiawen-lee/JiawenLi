@@ -10,7 +10,7 @@ Previously, I studied Mechanical Engineering at <a href="https://en.sjtu.edu.cn/
 
 
 ## News
-- **[Aug. 2026]** I started my Ph.D. in Computer Science at Purdue University, advised by Professor [Jason Wu](https://jasonwunix.com/)!
+- **[Aug. 2026]** I started my Ph.D. in Computer Science at Purdue University, advised by [Jason Wu](https://jasonwunix.com/)!
 - **[Oct. 2025]** Attending VL/HCC 2025 in Rayleigh, North Carolina.
 - **[Oct. 2025]** Attending UIST 2025 in Busan, South Korea.
 - **[June. 2025]** I am joinning [Sandwich Lab](https://toby.li/) as a summer research intern at Univeristy of Notre Dame!
